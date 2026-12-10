@@ -1,2 +1,11 @@
-name:validate files
-on:push
+name: validate files
+on:
+  push:
+jobs:
+  validate-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: get-repo-code
+        uses: actions/checkout@v4
+      - name: Validate html file
+        run: test -f "index.html"
