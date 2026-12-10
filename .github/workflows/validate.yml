@@ -2,6 +2,7 @@ name: validate files
 
 on:
   push:
+  workflow_dispatch: 
 
 jobs:
   validate-job:
